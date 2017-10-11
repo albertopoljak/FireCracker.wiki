@@ -1,3 +1,1 @@
-"I have high RAM" - when the program starts it will save all the words into (possibly very huge) word array and only when it's done it will save that array to disk as a word list file. This approach consumes lmemory (higher the complexity higher the RAM usage) but it increases overall program perfomance and reduces execution time.
-
-"I have low RAM" - when the program starts instead of adding all the words into (possibly very huge) word array and then saving that array to disk it will save EACH word to disk file EACH time the word is generated. This approach doesn't consume lot of memory but it decreases overall program perfomance and increases execution time.
+TO DO
